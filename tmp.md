@@ -109,7 +109,7 @@ To distribute the application easily via USB drive or application stores, the ap
  - Blocking power-saving mode
 
    In terms of controller UI to handle and monitor devices, the dashboard always needs to be displayed for users.
-   To avoid the black screen in the power-saving mode, the standalone Node-RED disables the mode.
+   To avoid the black screen in the power-saving mode, the standalone Node-RED disables this mode.
 
  - Disable flow editor
 
