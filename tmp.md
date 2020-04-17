@@ -46,7 +46,7 @@ Especially, the targets are users who have no CLI skills to install Node-RED usi
  - Node installation
 
    As same as original Node-RED, user can install nodes from user settings on the standalone Node-RED.
-   If the installer prepares npm command (or standalone Node-RED uses npm module in dependencies), users can reduce procedures to install the command.
+   If the installer prepares npm command (or standalone Node-RED uses npm module in dependencies), users can reduce procedures to install the npm command.
 
  - Projects feature as default
 
@@ -78,7 +78,7 @@ As needed, the Node-RED analyzes the data with edge processors or sends the data
  - Database
 
    To store sensor data, some database nodes are bundled as default.
-   SQLite node is the most suitable for the local environment because it can run without the database server.
+   Above all, SQLite node is the most suitable for the local environment because it can run without the database server.
 
  - Image and audio data handling
 
