@@ -87,7 +87,7 @@ As needed, the Node-RED analyzes the data with edge processors or sends the data
 
  - Disabling version up
 
-   Some users may want to make running Node-RED stable in edge environments because of risks of changing code except critical bugs.
+   Some users may want to make running Node-RED stable in edge environments to avoid risks of changing code except critical bugs.
    For this situation, the standalone Node-RED supports no- version-up option to stop the version-up process.
 
  - Raspbian support
