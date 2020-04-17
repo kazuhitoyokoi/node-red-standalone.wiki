@@ -40,7 +40,7 @@ Especially, the targets are users who have no CLI skills to install Node-RED usi
 
  - Automated version-up
 
-   In addition to updating by the installer, the automated version-up will be supported.
+   In addition to manual updating by the installer, the automated version-up will be supported.
    After releasing the new version of the standalone Node-RED, each standalone Node-RED notifies the update and users can install it by just clicking the update button.
   
  - Node installation
