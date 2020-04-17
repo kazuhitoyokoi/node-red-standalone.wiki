@@ -180,7 +180,7 @@ To customize the standalone Node-RED based on the above use cases, distributors 
  - Packaging for distributing
  
    In the packaging process, the distributor can specify the type of artifacts. For example, installer, single exe file, dmg package, deb package, and rpm package.
-   In the future, the deb and rpm package can be used with OS security patches when updating the distributed Node-RED environment.
+   In the future, the deb and rpm package can be used to update the distributed Node-RED environment when applying OS security patches.
 
 ## History
   - 2020-04-17 - Initial document
