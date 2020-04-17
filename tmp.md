@@ -144,7 +144,7 @@ To realize it, the standalone Node-RED supports auto startup, logging, and other
 
  - Multi-process
  
-   To accommodate a lot of Node-RED processes that run on a single server, the administrator allocates appropriate port numbers and user directory to use different Docker containers.
+   To accommodate a lot of Node-RED processes that run on a single server in the Docker case, the administrator allocates appropriate port numbers and user directory to use different containers.
    To realize the same usage as Docker container, the standalone Node-RED requires options to change port numbers and user directories.
 
  - Logging
