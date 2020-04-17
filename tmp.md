@@ -82,7 +82,7 @@ As needed, the Node-RED analyzes the data with edge processors or sends the data
 
  - Image and audio data handling
 
-   To handle image data, nodes that upload, visualize and analyze them are supported.
+   To handle image data in the video as a sensor use case, nodes that upload, visualize and analyze them are supported.
    For audio data, nodes that upload and play them are included.
 
  - Disabling version up
