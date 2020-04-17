@@ -25,7 +25,7 @@ This document describes the main use cases and requirements.
 ### Use case 1: Standalone application for flow development
 In use case 1, users use Node-RED as a desktop application like VS Code.
 With the Node-RED installer, it will be easy for users to set up the Node-RED environment.
-Especially, users who have no CLI skills to install Node-RED using commands.
+Especially, the targets are users who have no CLI skills to install Node-RED using commands like `npm install`.
 
 #### Requirements
  - Disabling browser access in desktop application mode
