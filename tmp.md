@@ -118,9 +118,11 @@ To distribute the application easily via USB drive or application stores, the ap
 
  - Single exe file
 
-   The single exec file including Node-RED, nodes, Node.js and Chromium is useful to make it portable.
+   The single exe file including Node-RED, nodes, Node.js and Chromium is useful to make it portable.
    To store data, the original Node-RED uses `.node-red` directory under the home directory as the default.
+   The normal standalone Node-RED uses the same home directory.
    On the other hand, portable standalone Node-RED should use the same directory as an exe file because a portable application will be carried using a USB drive.
+   These cases are specified in the building process.
 
 ### Use case 4: BaaS which provide REST API
 In use case 4, the standalone Node-RED is for server-side applications.
