@@ -8,7 +8,8 @@ The standalone Node-RED is a desktop version of Node-RED which includes Node-RED
 
 *Screenshot of the standalone Node-RED*
 
-It can be installed as a general application like VS code. And it is suitable for offline use cases.
+It can be installed as a general application like VS code.
+And it is also suitable for offline use cases because it contains all necessary components to execute Node-RED.
 This document describes the main use cases and requirements.
 
 ## Author
